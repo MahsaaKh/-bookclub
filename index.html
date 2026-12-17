@@ -28,16 +28,38 @@
         </section>
 
         <section class="dice-section">
-            <h2>Let's choose the genre!</h2>
 
-            <div id="genre-result">
-                🎲
+            <h2>Let's find a book!</h2>
+
+            <!-- GENRE DICE -->
+            <div class="dice-container">
+                <h3>First, choose a genre</h3>
+
+                <div id="genre-result">
+                    🎲
+                </div>
+
+                <button id="roll-genre">
+                    Roll for a genre
+                </button>
             </div>
 
-            <button id="roll-genre">
-                Roll for a genre
-            </button>
+
+            <!-- BOOK DICE -->
+            <div class="dice-container">
+                <h3>Now, choose a book</h3>
+
+                <div id="book-result">
+                    📚
+                </div>
+
+                <button id="roll-book" disabled>
+                    Roll for a book
+                </button>
+            </div>
+
         </section>
+
     </main>
 
     <!-- JavaScript -->
